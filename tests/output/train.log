@@ -1,0 +1,43 @@
+2025-11-09 15:56:17,946 INFO Starting BPE training on 1500 lines; target vocab=6000
+2025-11-09 15:57:20,275 INFO merge_step=100 vocab=1730 pairs=107520 elapsed=62.3s
+2025-11-09 15:57:37,613 INFO merge_step=200 vocab=1830 pairs=108127 elapsed=79.7s
+2025-11-09 15:57:53,862 INFO merge_step=300 vocab=1930 pairs=108734 elapsed=95.9s
+2025-11-09 15:58:10,576 INFO merge_step=400 vocab=2030 pairs=109280 elapsed=112.6s
+2025-11-09 15:58:27,236 INFO merge_step=500 vocab=2130 pairs=109808 elapsed=129.3s
+2025-11-09 15:58:44,257 INFO merge_step=600 vocab=2230 pairs=110319 elapsed=146.3s
+2025-11-09 15:59:01,690 INFO merge_step=700 vocab=2330 pairs=110737 elapsed=163.7s
+2025-11-09 15:59:20,247 INFO merge_step=800 vocab=2430 pairs=111146 elapsed=182.3s
+2025-11-09 15:59:37,369 INFO merge_step=900 vocab=2530 pairs=111551 elapsed=199.4s
+2025-11-09 16:00:05,026 INFO Starting BPE training on 1500 lines; target vocab=6000
+2025-11-09 16:00:39,940 INFO pass=5 total_merges=1000 vocab=1260 pairs=92785 elapsed=34.9s
+2025-11-09 16:01:09,217 INFO pass=10 total_merges=2000 vocab=2260 pairs=109111 elapsed=64.2s
+2025-11-09 16:01:22,596 INFO Starting BPE training on 1500 lines; target vocab=6000
+2025-11-09 16:01:23,032 INFO Fast test mode enabled: synthetic bulk token generation
+2025-11-09 16:01:23,048 INFO Fast mode vocab built: size=4839
+2025-11-09 16:03:30,284 INFO Starting BPE training on 1500 lines; target vocab=6000
+2025-11-09 16:03:30,691 INFO Fast test mode enabled: accelerated bulk merge passes
+2025-11-09 16:04:42,621 INFO fast_pass=5 merges=2500 vocab=2760 pairs=110252 elapsed=72.3s
+2025-11-09 16:06:23,824 INFO Starting BPE training on 1500 lines; target vocab=6000
+2025-11-09 16:06:24,222 INFO Fast test mode enabled: hierarchical disjoint merges
+2025-11-09 16:06:24,357 INFO fast_pass=2 merges=5740 vocab=6000 created_pass=4370 elapsed=0.5s
+2025-11-09 16:06:24,357 INFO Finished training: steps=5740 vocab=6000 time=0.5s
+2025-11-09 16:08:17,678 INFO Starting BPE training on 1200 lines; target vocab=6000
+2025-11-09 16:08:17,988 INFO Fast test mode enabled: hierarchical disjoint merges
+2025-11-09 16:08:18,040 INFO fast_pass=2 merges=275 vocab=535 created_pass=229 elapsed=0.4s
+2025-11-09 16:08:18,041 INFO fast_pass=2 est_ratio=3.169 tokens=46552 bits_per_tok=10
+2025-11-09 16:08:18,051 INFO fast_pass=4 merges=3788 vocab=4048 created_pass=2792 elapsed=0.4s
+2025-11-09 16:08:18,051 INFO fast_pass=4 est_ratio=10.169 tokens=12090 bits_per_tok=12
+2025-11-09 16:08:18,051 INFO Finished training: steps=5740 vocab=6000 time=0.4s
+2025-11-09 16:08:33,147 INFO Starting BPE training on 2 lines; target vocab=300
+2025-11-09 16:08:33,163 INFO pass=5 merges=13 vocab=273 pairs=0 elapsed=0.0s
+2025-11-09 16:08:33,163 INFO Finished training: steps=13 vocab=273 time=0.0s
+2025-11-09 16:08:33,163 INFO Starting BPE training on 4 lines; target vocab=600
+2025-11-09 16:08:33,173 INFO pass=5 merges=157 vocab=417 pairs=2 elapsed=0.0s
+2025-11-09 16:08:33,173 INFO Finished training: steps=159 vocab=419 time=0.0s
+2025-11-09 16:08:33,204 INFO Starting BPE training on 1200 lines; target vocab=6000
+2025-11-09 16:08:33,506 INFO Fast test mode enabled: hierarchical disjoint merges
+2025-11-09 16:08:33,550 INFO fast_pass=2 merges=275 vocab=535 created_pass=229 elapsed=0.3s
+2025-11-09 16:08:33,550 INFO fast_pass=2 est_ratio=3.169 tokens=46552 bits_per_tok=10
+2025-11-09 16:08:33,569 INFO fast_pass=4 merges=3788 vocab=4048 created_pass=2792 elapsed=0.4s
+2025-11-09 16:08:33,569 INFO fast_pass=4 est_ratio=10.169 tokens=12090 bits_per_tok=12
+2025-11-09 16:08:33,575 INFO Finished training: steps=5740 vocab=6000 time=0.4s

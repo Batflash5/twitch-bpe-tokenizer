@@ -1,0 +1,77 @@
+2025-11-16 16:43:36,313 INFO Loading and cleaning dataset: data\twitch_chat.parquet
+2025-11-16 16:44:06,031 INFO Collected train=3800000 lines; val=200000 lines
+2025-11-16 16:44:06,032 INFO Starting BPE training on 3800000 lines; target vocab=56000
+2025-11-16 16:44:06,032 INFO Settings: granularity=word ratio_metric=entropy ratio_target=3.06 bucket_cap=56000
+2025-11-16 16:46:12,379 INFO word-mode cap: uniques(before)=416665 keep_n=1500
+2025-11-16 16:46:43,302 INFO char cap: uniques(before)=1498 keep_c=150
+2025-11-16 16:47:16,668 INFO init_vocab_size=6285 (post-cap) granularity=word
+2025-11-16 16:47:16,669 INFO Fast TRAIN mode enabled (batched merges & sampling) due to large corpus or flag.
+2025-11-16 16:47:50,714 INFO fast_train_pass=1 merged_batch=1200 total_merges=1200 vocab=7485 est_ratio=2.168 TOP_K=1200 tokens=32331268 elapsed=224.7s
+2025-11-16 16:48:23,920 INFO fast_train_pass=2 merged_batch=1155 total_merges=2355 vocab=8640 est_ratio=2.249 TOP_K=1200 tokens=29579269 elapsed=257.9s
+2025-11-16 16:49:01,274 INFO fast_train_pass=3 merged_batch=1060 total_merges=3415 vocab=9700 est_ratio=2.303 TOP_K=1200 tokens=28191677 elapsed=295.2s
+2025-11-16 16:49:40,732 INFO fast_train_pass=4 merged_batch=959 total_merges=4374 vocab=10659 est_ratio=2.340 TOP_K=1200 tokens=27428331 elapsed=334.7s
+2025-11-16 16:50:19,460 INFO fast_train_pass=5 merged_batch=899 total_merges=5273 vocab=11558 est_ratio=2.367 TOP_K=1200 tokens=26888481 elapsed=373.4s
+2025-11-16 16:51:02,961 INFO fast_train_pass=6 merged_batch=846 total_merges=6119 vocab=12404 est_ratio=2.388 TOP_K=1200 tokens=26483353 elapsed=416.9s
+2025-11-16 16:51:42,991 INFO fast_train_pass=7 merged_batch=815 total_merges=6934 vocab=13219 est_ratio=2.405 TOP_K=1200 tokens=26161065 elapsed=457.0s
+2025-11-16 16:52:30,023 INFO fast_train_pass=8 merged_batch=785 total_merges=7719 vocab=14004 est_ratio=2.419 TOP_K=1200 tokens=25896776 elapsed=504.0s
+2025-11-16 16:53:07,850 INFO fast_train_pass=9 merged_batch=774 total_merges=8493 vocab=14778 est_ratio=2.432 TOP_K=1200 tokens=25666819 elapsed=541.8s
+2025-11-16 16:53:46,993 INFO fast_train_pass=10 merged_batch=759 total_merges=9252 vocab=15537 est_ratio=2.444 TOP_K=1200 tokens=25462465 elapsed=581.0s
+2025-11-16 16:54:32,794 INFO fast_train_pass=11 merged_batch=737 total_merges=9989 vocab=16274 est_ratio=2.454 TOP_K=1200 tokens=25283453 elapsed=626.8s
+2025-11-16 16:55:11,371 INFO fast_train_pass=12 merged_batch=728 total_merges=10717 vocab=17002 est_ratio=2.464 TOP_K=1200 tokens=25123857 elapsed=665.3s
+2025-11-16 16:55:50,497 INFO fast_train_pass=13 merged_batch=717 total_merges=11434 vocab=17719 est_ratio=2.473 TOP_K=1200 tokens=24972900 elapsed=704.5s
+2025-11-16 16:56:31,200 INFO fast_train_pass=14 merged_batch=706 total_merges=12140 vocab=18425 est_ratio=2.482 TOP_K=1200 tokens=24832796 elapsed=745.2s
+2025-11-16 16:57:11,136 INFO fast_train_pass=15 merged_batch=694 total_merges=12834 vocab=19119 est_ratio=2.489 TOP_K=1200 tokens=24706311 elapsed=785.1s
+2025-11-16 16:57:51,530 INFO fast_train_pass=16 merged_batch=686 total_merges=13520 vocab=19805 est_ratio=2.497 TOP_K=1200 tokens=24587872 elapsed=825.5s
+2025-11-16 16:58:33,216 INFO fast_train_pass=17 merged_batch=675 total_merges=14195 vocab=20480 est_ratio=2.503 TOP_K=1200 tokens=24484398 elapsed=867.2s
+2025-11-16 16:59:13,597 INFO fast_train_pass=18 merged_batch=668 total_merges=14863 vocab=21148 est_ratio=2.509 TOP_K=1200 tokens=24385114 elapsed=907.6s
+2025-11-16 16:59:56,236 INFO fast_train_pass=19 merged_batch=657 total_merges=15520 vocab=21805 est_ratio=2.514 TOP_K=1200 tokens=24290888 elapsed=950.2s
+2025-11-16 17:00:28,505 INFO fast_train_pass=20 merged_batch=647 total_merges=16167 vocab=22452 est_ratio=2.520 TOP_K=1200 tokens=24207158 elapsed=982.5s
+2025-11-16 17:00:56,855 INFO fast_train_pass=21 merged_batch=633 total_merges=16800 vocab=23085 est_ratio=2.524 TOP_K=1200 tokens=24126408 elapsed=1010.8s
+2025-11-16 17:01:39,031 INFO fast_train_pass=22 merged_batch=619 total_merges=17419 vocab=23704 est_ratio=2.529 TOP_K=1200 tokens=24055965 elapsed=1053.0s
+2025-11-16 17:02:21,552 INFO fast_train_pass=23 merged_batch=610 total_merges=18029 vocab=24314 est_ratio=2.533 TOP_K=1200 tokens=23984304 elapsed=1095.5s
+2025-11-16 17:03:02,541 INFO fast_train_pass=24 merged_batch=601 total_merges=18630 vocab=24915 est_ratio=2.537 TOP_K=1200 tokens=23917862 elapsed=1136.5s
+2025-11-16 17:03:43,260 INFO fast_train_pass=25 merged_batch=594 total_merges=19224 vocab=25509 est_ratio=2.541 TOP_K=1200 tokens=23861747 elapsed=1177.2s
+2025-11-16 17:04:23,504 INFO fast_train_pass=26 merged_batch=592 total_merges=19816 vocab=26101 est_ratio=2.544 TOP_K=1200 tokens=23803041 elapsed=1217.5s
+2025-11-16 17:05:03,092 INFO fast_train_pass=27 merged_batch=590 total_merges=20406 vocab=26691 est_ratio=2.548 TOP_K=1200 tokens=23744693 elapsed=1257.1s
+2025-11-16 17:05:44,874 INFO fast_train_pass=28 merged_batch=581 total_merges=20987 vocab=27272 est_ratio=2.551 TOP_K=1200 tokens=23694562 elapsed=1298.8s
+2025-11-16 17:06:28,781 INFO fast_train_pass=29 merged_batch=574 total_merges=21561 vocab=27846 est_ratio=2.555 TOP_K=1200 tokens=23644323 elapsed=1342.7s
+2025-11-16 17:07:09,522 INFO fast_train_pass=30 merged_batch=570 total_merges=22131 vocab=28416 est_ratio=2.558 TOP_K=1200 tokens=23594534 elapsed=1383.5s
+2025-11-16 17:07:52,311 INFO fast_train_pass=31 merged_batch=564 total_merges=22695 vocab=28980 est_ratio=2.561 TOP_K=1200 tokens=23545557 elapsed=1426.3s
+2025-11-16 17:08:35,908 INFO fast_train_pass=32 merged_batch=553 total_merges=23248 vocab=29533 est_ratio=2.564 TOP_K=1200 tokens=23502124 elapsed=1469.9s
+2025-11-16 17:09:16,738 INFO fast_train_pass=33 merged_batch=544 total_merges=23792 vocab=30077 est_ratio=2.567 TOP_K=1200 tokens=23462976 elapsed=1510.7s
+2025-11-16 17:10:00,479 INFO fast_train_pass=34 merged_batch=538 total_merges=24330 vocab=30615 est_ratio=2.569 TOP_K=1200 tokens=23422703 elapsed=1554.4s
+2025-11-16 17:10:41,995 INFO fast_train_pass=35 merged_batch=533 total_merges=24863 vocab=31148 est_ratio=2.572 TOP_K=1200 tokens=23380626 elapsed=1596.0s
+2025-11-16 17:11:26,915 INFO fast_train_pass=36 merged_batch=526 total_merges=25389 vocab=31674 est_ratio=2.574 TOP_K=1200 tokens=23341210 elapsed=1640.9s
+2025-11-16 17:12:13,323 INFO fast_train_pass=37 merged_batch=522 total_merges=25911 vocab=32196 est_ratio=2.577 TOP_K=1200 tokens=23302972 elapsed=1687.3s
+2025-11-16 17:13:01,481 INFO fast_train_pass=38 merged_batch=517 total_merges=26428 vocab=32713 est_ratio=2.579 TOP_K=1200 tokens=23264852 elapsed=1735.4s
+2025-11-16 17:13:51,092 INFO fast_train_pass=39 merged_batch=510 total_merges=26938 vocab=33223 est_ratio=2.581 TOP_K=1200 tokens=23234081 elapsed=1785.1s
+2025-11-16 17:14:36,157 INFO fast_train_pass=40 merged_batch=504 total_merges=27442 vocab=33727 est_ratio=2.584 TOP_K=1200 tokens=23204679 elapsed=1830.1s
+2025-11-16 17:15:16,315 INFO fast_train_pass=41 merged_batch=499 total_merges=27941 vocab=34226 est_ratio=2.586 TOP_K=1200 tokens=23174588 elapsed=1870.3s
+2025-11-16 17:16:02,605 INFO fast_train_pass=42 merged_batch=491 total_merges=28432 vocab=34717 est_ratio=2.588 TOP_K=1200 tokens=23143440 elapsed=1916.6s
+2025-11-16 17:16:45,269 INFO fast_train_pass=43 merged_batch=482 total_merges=28914 vocab=35199 est_ratio=2.590 TOP_K=1200 tokens=23112540 elapsed=1959.2s
+2025-11-16 17:17:24,775 INFO fast_train_pass=44 merged_batch=473 total_merges=29387 vocab=35672 est_ratio=2.592 TOP_K=1200 tokens=23082890 elapsed=1998.7s
+2025-11-16 17:18:00,838 INFO fast_train_pass=45 merged_batch=464 total_merges=29851 vocab=36136 est_ratio=2.593 TOP_K=1200 tokens=23055007 elapsed=2034.8s
+2025-11-16 17:18:37,994 INFO fast_train_pass=46 merged_batch=451 total_merges=30302 vocab=36587 est_ratio=2.595 TOP_K=1200 tokens=23026961 elapsed=2072.0s
+2025-11-16 17:19:19,514 INFO fast_train_pass=47 merged_batch=445 total_merges=30747 vocab=37032 est_ratio=2.596 TOP_K=1200 tokens=23000807 elapsed=2113.5s
+2025-11-16 17:19:52,454 INFO fast_train_pass=48 merged_batch=442 total_merges=31189 vocab=37474 est_ratio=2.598 TOP_K=1200 tokens=22980629 elapsed=2146.4s
+2025-11-16 17:20:23,431 INFO fast_train_pass=49 merged_batch=437 total_merges=31626 vocab=37911 est_ratio=2.599 TOP_K=1200 tokens=22961019 elapsed=2177.4s
+2025-11-16 17:20:57,097 INFO fast_train_pass=50 merged_batch=437 total_merges=32063 vocab=38348 est_ratio=2.601 TOP_K=1200 tokens=22940966 elapsed=2211.1s
+2025-11-16 17:21:34,690 INFO fast_train_pass=51 merged_batch=435 total_merges=32498 vocab=38783 est_ratio=2.603 TOP_K=1200 tokens=22921742 elapsed=2248.7s
+2025-11-16 17:22:15,244 INFO fast_train_pass=52 merged_batch=430 total_merges=32928 vocab=39213 est_ratio=2.604 TOP_K=1200 tokens=22902155 elapsed=2289.2s
+2025-11-16 17:22:57,675 INFO fast_train_pass=53 merged_batch=421 total_merges=33349 vocab=39634 est_ratio=2.605 TOP_K=1200 tokens=22882270 elapsed=2331.6s
+2025-11-16 17:23:42,885 INFO fast_train_pass=54 merged_batch=419 total_merges=33768 vocab=40053 est_ratio=2.606 TOP_K=1200 tokens=22862837 elapsed=2376.9s
+2025-11-16 17:24:53,551 INFO fast_train_pass=55 merged_batch=417 total_merges=34185 vocab=40470 est_ratio=2.607 TOP_K=1200 tokens=22842885 elapsed=2447.5s
+2025-11-16 17:25:57,528 INFO fast_train_pass=56 merged_batch=414 total_merges=34599 vocab=40884 est_ratio=2.608 TOP_K=1200 tokens=22822411 elapsed=2511.5s
+2025-11-16 17:27:08,332 INFO fast_train_pass=57 merged_batch=410 total_merges=35009 vocab=41294 est_ratio=2.610 TOP_K=1200 tokens=22802191 elapsed=2582.3s
+2025-11-16 17:28:15,101 INFO fast_train_pass=58 merged_batch=406 total_merges=35415 vocab=41700 est_ratio=2.611 TOP_K=1200 tokens=22781555 elapsed=2649.1s
+2025-11-16 17:29:24,828 INFO fast_train_pass=59 merged_batch=397 total_merges=35812 vocab=42097 est_ratio=2.612 TOP_K=1200 tokens=22760697 elapsed=2718.8s
+2025-11-16 17:30:25,740 INFO fast_train_pass=60 merged_batch=379 total_merges=36191 vocab=42476 est_ratio=2.613 TOP_K=1200 tokens=22740699 elapsed=2779.7s
+2025-11-16 17:31:11,166 INFO fast_train_pass=61 merged_batch=372 total_merges=36563 vocab=42848 est_ratio=2.614 TOP_K=1200 tokens=22721880 elapsed=2825.1s
+2025-11-16 17:32:01,383 INFO fast_train_pass=62 merged_batch=333 total_merges=36896 vocab=43181 est_ratio=2.615 TOP_K=1200 tokens=22705855 elapsed=2875.4s
+2025-11-16 17:32:48,039 INFO fast_train_pass=63 merged_batch=101 total_merges=36997 vocab=43282 est_ratio=2.615 TOP_K=1200 tokens=22701315 elapsed=2922.0s
+2025-11-16 17:33:36,449 INFO fast_train_pass=64 merged_batch=54 total_merges=37051 vocab=43336 est_ratio=2.615 TOP_K=1200 tokens=22698872 elapsed=2970.4s
+2025-11-16 17:34:24,841 INFO fast_train_pass=65 merged_batch=33 total_merges=37084 vocab=43369 est_ratio=2.615 TOP_K=1200 tokens=22697252 elapsed=3018.8s
+2025-11-16 17:35:13,384 INFO fast_train_pass=66 merged_batch=19 total_merges=37103 vocab=43388 est_ratio=2.615 TOP_K=1200 tokens=22696268 elapsed=3067.4s
+2025-11-16 17:36:02,354 INFO fast_train_pass=67 merged_batch=10 total_merges=37113 vocab=43398 est_ratio=2.615 TOP_K=1200 tokens=22695581 elapsed=3116.3s
+2025-11-16 17:36:50,823 INFO fast_train_pass=68 merged_batch=8 total_merges=37121 vocab=43406 est_ratio=2.616 TOP_K=1200 tokens=22694965 elapsed=3164.8s
+2025-11-16 17:37:57,566 INFO fast_train_pass=69 merged_batch=7 total_merges=37128 vocab=43413 est_ratio=2.616 TOP_K=1200 tokens=22694364 elapsed=3231.5s
